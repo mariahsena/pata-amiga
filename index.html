@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pata Amiga - Clínica Veterinária</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- CABEÇALHO E NAVEGAÇÃO -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="/assests/clinica-pata.png" alt="Pata Amiga" />
+            </div>
+            <nav class="nav">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#sobre" class="nav-link">Sobre nós</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#produtos" class="nav-link">Produtos</a>
+                <a href="#galeria" class="nav-link">Galeria</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SEÇÃO DESTAQUE -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <img class="hero-titulo" src="/assests/pata-amiga.png" alt="Pata Amiga" />
+                <h2 class="hero-subtitle">Feita para seu pet</h2>
+                <p class="hero-description">Agende consultas online, peça medicamentos de forma prática e oferecemos o melhor tratamento ao seu amigo de patas!</p>
+            </div>
+            <div class="hero-image">
+                <img src="/assests/cachorro1.png" alt="Cachorro feliz" />
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SEÇÃO SOBRE NÓS -->
+    <section id="sobre" class="sobre">
+        <div class="sobre-container">
+            <div class="sobre-image">
+                <img src="/assests/cachorro6.png" alt="Veterinária com cachorro" />
+            </div>
+            <div class="sobre-content">
+                <h2 class="section-title">Sobre nós</h2>
+                <p class="section-intro">A Clínica Veterinária Pata Amiga nasceu do amor pelos animais para oferecer:</p>
+                <ul class="features-list">
+                    <li>✓ Um atendimento de qualidade.</li>
+                    <li>✓ Profissionais dedicados e apaixonados.</li>
+                    <li>✓ Práticas médicas confiáveis.</li>
+                </ul>
+                <p class="section-text">Na Pata Amiga, acreditamos que cuidar é um ato de amor — e é com esse amor que recebemos todos os nossos pacientes, de patas abertas!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO SERVIÇOS -->
+    <section id="servicos" class="servicos">
+        <div class="servicos-container">
+            <div class="servicos-content">
+                <h2 class="servicos-title">Se torne uma Pata Amiga!</h2>
+                <button class="btn-register" onclick="alert('Redirecionando para o formulário de registro...')">Registre seu animal</button>
+            </div>
+            <div class="servicos-list">
+                    <div class="servico-item">
+                        <span class="preco">R$ 80,00</span>
+                        <span class="descricao">Banho e tosa (pequeno porte)</span>
+                    </div>
+                    <div class="servico-item">
+                        <span class="preco">R$ 100,00</span>
+                        <span class="descricao">Banho e tosa (grande porte)</span>
+                    </div>
+                    <div class="servico-item">
+                        <span class="preco">R$ 450,00</span>
+                        <span class="descricao">Castração de machos</span>
+                    </div>
+                    <div class="servico-item">
+                        <span class="preco">R$ 800,00</span>
+                        <span class="descricao">Castração de fêmeas</span>
+                    </div>
+                    <div class="servico-item">
+                        <span class="preco">R$ 35,00</span>
+                        <span class="descricao">Vacinação</span>
+                    </div>
+                    <div class="servico-item">
+                        <span class="preco">R$ 1.225,00</span>
+                        <span class="descricao">Cirurgia de emergência</span>
+                    </div>
+                    <div class="servico-item">
+                        <span class="preco">R$ 120,00</span>
+                        <span class="descricao">Exame de retina</span>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO PRODUTOS -->
+    <section id="produtos" class="produtos">
+        <h2 class="section-title-center">Verifique nossos produtos</h2>
+        <div class="produtos-grid">
+            <div class="produto-card">
+                <img src="/assests/cachorro4.png" alt="Rações" />
+                <h3>Rações</h3>
+            </div>
+            <div class="produto-card">
+                <img src="/assests/cachorro5.png" alt="Brinquedos" />
+                <h3>Brinquedos</h3>
+            </div>
+            <div class="produto-card">
+                <img src="/assests/higiene.png" alt="Higiene" />
+                <h3>Higiene</h3>
+            </div>
+            <div class="produto-card">
+                <img src="/assests/gato.jpg" alt="Camas" />
+                <h3>Camas</h3>
+            </div>
+            <div class="produto-card">
+                <img src="/assests/cachorro2.png" alt="Medicamentos" />
+                <h3>Medicamentos</h3>
+            </div>
+            <div class="produto-card">
+                <img src="/assests/cachorro9.png" alt="Acessórios" />
+                <h3>Acessórios</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO GALERIA -->
+    <section id="galeria" class="galeria">
+        <h2 class="section-title-left">GALERIA</h2>
+        <div class="galeria-container">
+            <button class="galeria-btn prev" onclick="scrollGaleria(-350)">❮</button>
+            <div class="galeria-grid" id="galeriaGrid">
+                <div class="galeria-item">
+                    <img src="/assests/galeria.jpg" alt="Veterinária com cachorro" />
+                </div>
+                <div class="galeria-item">
+                    <img src="/assests/galeria2.jpg" alt="Gato no consultório" />
+                </div>
+                <div class="galeria-item">
+                    <img src="/assests/galeria3.jpg" alt="Veterinária com animais" />
+                </div>
+                <div class="galeria-item">
+                    <img src="/assests/galeria4.jpg" alt="Consulta veterinária" />
+                </div>
+                <div class="galeria-item">
+                    <img src="/assests/galeria5.jpg" alt="Animais felizes" />
+                </div>
+                <div class="galeria-item">
+                    <img src="/assests/galeria6.webp" alt="Atendimento" />
+                </div>
+            </div>
+            <button class="galeria-btn next" onclick="scrollGaleria(350)">❯</button>
+        </div>
+    </section>
+
+    <!-- SEÇÃO AVALIAÇÕES -->
+    <section id="avaliacoes" class="avaliacoes">
+        <h2 class="section-title-left">Avaliações</h2>
+        <div class="avaliacoes-grid">
+            <div class="avaliacao-card">
+                <div class="avaliacao-header">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=50&h=50&fit=crop" alt="Livia Moraes" class="avatar" />
+                    <div class="avaliacao-info">
+                        <h4>Livia Moraes</h4>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <p class="avaliacao-texto">Quando meu cachorro ficou doente, fiquei desesperada. Fui atendida com tanto carinho que me emocional. A equipe cuidou dele como se fosse da família. Ele está ótimo, e sou eternamente grata por tudo que fizeram. É uma clínica que vai além do tratamento — eles cuidam com amor de verdade!</p>
+            </div>
+            <div class="avaliacao-card">
+                <div class="avaliacao-header">
+                    <img src="/assests/iconeperfil.png" alt="Luis Barbosa" class="avatar" />
+                    <div class="avaliacao-info">
+                        <h4>Luis Barbosa</h4>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <p class="avaliacao-texto">Equipe incrível e super competente. Cuidaram muito bem do meu cachorro e explicaram tudo com clareza. 😊</p>
+            </div>
+            <div class="avaliacao-card">
+                <div class="avaliacao-header">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=50&h=50&fit=crop" alt="Jessica Ruiz" class="avatar" />
+                    <div class="avaliacao-info">
+                        <h4>Henrique Ruiz</h4>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <p class="avaliacao-texto">Atendimento nota 10! Levei minha coelha e foram super cuidadosos. Dá pra ver que amam o que fazem.</p>
+            </div>
+            <div class="avaliacao-card">
+                <div class="avaliacao-header">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop" alt="Marco Túlio" class="avatar" />
+                    <div class="avaliacao-info">
+                        <h4>Marco Túlio</h4>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <p class="avaliacao-texto">Levo meus dois gatos para essa clínica há mais de um ano e só tenho elogios. Os veterinários são super atenciosos, explicam tudo com calma e tratam os bichinhos com muito carinho. A estrutura é limpa, organizada e o atendimento é sempre rápido. Recomendo de olhos fechados!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="contato">
+        <div class="contato-container">
+            <h2 class="contato-title">Entre em contato:</h2>
+            <p class="contato-subtitle">Envie uma mensagem para nós. Responderemos o mais breve possível.</p>
+            <form class="contato-form" onsubmit="handleFormSubmit(event)">
+                <input type="text" placeholder="Seu nome" required />
+                <input type="email" placeholder="Seu Email" required />
+                <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+                <button type="submit" class="btn-enviar">ENVIAR</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Redes Sociais</h4>
+                <div class="social-links">
+                    <a href="#" class="social-icon" title="Facebook">f</a>
+                    <a href="#" class="social-icon" title="Instagram">📷</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Telefone</h4>
+                <p>(11) 9923-37890</p>
+            </div>
+            <div class="footer-section">
+                <h4>Email</h4>
+                <p>PataAmiga326@gmail.com</p>
+            </div>
+            <div class="footer-section">
+                <h4>Endereço</h4>
+                <p>Rua das Flores, nº 125, Bairro Jardim Primavera, São Paulo - SP</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
